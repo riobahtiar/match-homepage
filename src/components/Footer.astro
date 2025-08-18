@@ -1,12 +1,14 @@
 ---
 import logoStar from '../assets/logo-star.svg'
-import { author } from '../sample'
+
 
 const socials = [
-  { icon: 'ri-tiktok-fill', link: author.tiktok },
-	{ icon: 'ri-instagram-line', link: author.ig },
-  { icon: 'ri-twitter-x-line', link: author.x },
+  { icon: 'ri-tiktok-fill', link: '#' },
+	{ icon: 'ri-instagram-line', link: '#' },
+  { icon: 'ri-twitter-x-line', link: '#' },
 ]
+
+const email = 'info@jodoh.app'
 
 ---
 
@@ -14,13 +16,14 @@ const socials = [
     <div class="max-w-3xl mx-auto flex justify-center flex-col gap-5 md:gap-0 md:grid md:grid-cols-3 items-center">
       <div class="flex-1 font-bold">
         <a href="/" class="flex items-center gap-3 text-xl">
-            <img src={logoStar.src} alt="logo" width="30" /> {author.nickname}
+            <img src={logoStar.src} alt="logo" width="30" /> JodohApp
         </a>
       </div>
       <div class="text-center">
-        <p>© {new Date().getFullYear()} {author.nickname}. All rights reserved.</p>
+        <p>© {new Date().getFullYear()} JodohApp. All rights reserved.</p>
       </div>
-      <div class="flex md:justify-end gap-5">
+      <div class="flex md:justify-end gap-5 items-center">
+        <a href={`mailto:${email}`} class="transition-all duration-200 hover:translate-y-[2px]">{email}</a>
         {socials.map(item => ( 
           <a href={item.link} target="_blank" class="transition-all duration-200 hover:translate-y-[2px]"><i class={`${item.icon} text-2xl`}></i></a>
         ))}

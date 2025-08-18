@@ -9,8 +9,11 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@astrojs/cloudflare": "^12.6.4",
+    "@astrojs/partytown": "^2.1.4",
+    "@astrojs/sitemap": "^3.5.0",
     "@tailwindcss/vite": "^4.1.1",
-    "astro": "^5.5.3",
+    "astro": "5.13.2",
     "gsap": "^3.12.7",
     "tailwindcss": "^4.1.1"
   }
