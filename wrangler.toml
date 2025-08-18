@@ -1,0 +1,6 @@
+name = "homepage"
+main = "./dist/_worker.js"
+compatibility_date = "2025-08-18"
+
+[site]
+bucket = "./dist"
