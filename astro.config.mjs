@@ -17,5 +17,5 @@ export default defineConfig({
   },
 
   integrations: [sitemap(), partytown()],
-  adapter: cloudflare(),
+  adapter: cloudflare({ mode: 'advanced' }),
 });
