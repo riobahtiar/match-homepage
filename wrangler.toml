@@ -1,4 +1,4 @@
-name = "homepage"
+name = 'match-homepage'
 main = "./dist/_worker.js"
 compatibility_date = "2025-08-18"
 
